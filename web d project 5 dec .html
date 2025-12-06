@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Table</title>
+
+    <style>
+        /* Reset default browser margins and fonts */
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Background styling for the whole page */
+        body {
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        /* Flexbox container to align the pricing cards in a row */
+        .pricing-container {
+            display: flex;
+            gap: 25px;  /* space between cards */
+        }
+
+        /* Styling of each pricing card */
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+            text-align: center;
+
+            /* subtle shadow */
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+
+            /* slight fade hover effect */
+            transition: 0.3s ease;
+        }
+
+        /* Hover effect on card */
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Plan title styling (Basic, Standard, Premium) */
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        /* Price styling */
+        .card h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .card h1 span {
+            font-size: 16px;   /* /month text smaller */
+            color: gray;
+        }
+
+        /* List styling for features */
+        .card ul {
+            list-style: none;  /* remove bullets */
+            margin-bottom: 20px;
+        }
+
+        .card ul li {
+            margin: 8px 0;
+            font-size: 15px;
+        }
+
+        /* Sign Up button styling */
+        .card button {
+            background: #ff4d4d;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+
+            transition: 0.3s ease;
+        }
+
+        /* Hover effect for button */
+        .card button:hover {
+            background: #d93636;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Main container to hold all pricing cards -->
+    <div class="pricing-container">
+
+        <!-- Basic Plan Card -->
+        <div class="card">
+            <h2>Basic</h2>
+            <h1>$11.99<span>/month</span></h1>
+
+            <!-- Features list -->
+            <ul>
+                <li>✔ 16GB Storage</li>
+                <li>✔ 1 User</li>
+                <li>✔ Support</li>
+            </ul>
+
+            <button>Sign Up</button>
+        </div>
+
+        <!-- Standard Plan Card -->
+        <div class="card">
+            <h2>Standard</h2>
+            <h1>$19.99<span>/month</span></h1>
+
+            <!-- Features list -->
+            <ul>
+                <li>✔ 50GB Storage</li>
+                <li>✔ 5 Users</li>
+                <li>✔ Phone & Email Support</li>
+            </ul>
+
+            <button>Sign Up</button>
+        </div>
+
+        <!-- Premium Plan Card -->
+        <div class="card">
+            <h2>Premium</h2>
+            <h1>$49.99<span>/month</span></h1>
+
+            <!-- Features list -->
+            <ul>
+                <li>✔ 100GB Storage</li>
+                <li>✔ 10 Users</li>
+                <li>✔ 24/7 Support</li>
+            </ul>
+
+            <button>Sign Up</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
